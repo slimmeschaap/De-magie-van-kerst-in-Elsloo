@@ -1747,11 +1747,7 @@ body.chapter-mode.active-stop-9 #stop9 {
 
     navigation.replaceChildren();
 
-    const back = document.createElement("a");
-    back.href = "/De-magie-van-kerst-in-Elsloo/#wandeling";
-    back.className = "back";
-    back.textContent = "← Terug naar start";
-    navigation.appendChild(back);
+   
 
     if (number < 9) {
       const next = document.createElement("a");
@@ -1760,7 +1756,7 @@ body.chapter-mode.active-stop-9 #stop9 {
       navigation.appendChild(next);
     } else {
       const finish = document.createElement("a");
-      finish.href = "/";
+      finish.href = "/De-magie-van-kerst-in-Elsloo/#wandeling";
       finish.textContent = "Terug naar de startpagina";
       navigation.appendChild(finish);
     }
