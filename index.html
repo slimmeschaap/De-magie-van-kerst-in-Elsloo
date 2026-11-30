@@ -1967,8 +1967,7 @@ document.querySelectorAll("img[data-character-image]").forEach((image) => {
   function controleerToegang() {
     const starttijd = localStorage.getItem(SLEUTEL);
 if (!starttijd && /^#stop[1-9]$/.test(location.hash)) {
-  window.location.replace("/");
-  return false;
+  localStorage.setItem(SLEUTEL, Date.now().toString());
 }
     if (starttijd && Date.now() - Number(starttijd) >= DUUR) {
       document.body.innerHTML = `
